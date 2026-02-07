@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-industrial",
+      "description": "Modern water treatment facility with advanced piping and filtration systems",
+      "imageUrl": "https://picsum.photos/seed/greenwave-hero/1200/800",
+      "imageHint": "industrial water treatment"
+    },
+    {
+      "id": "lab-testing",
+      "description": "NABL laboratory for water and environmental testing",
+      "imageUrl": "https://picsum.photos/seed/greenwave-lab/600/400",
+      "imageHint": "chemical laboratory"
+    },
+    {
+      "id": "plant-maintenance",
+      "description": "Technician performing maintenance on an effluent treatment plant",
+      "imageUrl": "https://picsum.photos/seed/greenwave-maintenance/600/400",
+      "imageHint": "industrial maintenance"
+    },
+    {
+      "id": "biological-reactor",
+      "description": "Large scale biological reactor for sewage treatment",
+      "imageUrl": "https://picsum.photos/seed/greenwave-reactor/600/400",
+      "imageHint": "wastewater treatment"
+    },
+    {
+      "id": "aerobic-system",
+      "description": "Sequential Batch Reactor (SBR) system for aerobic treatment",
+      "imageUrl": "https://picsum.photos/seed/aerobic-1/600/600",
+      "imageHint": "aerobic treatment"
+    },
+    {
+      "id": "anaerobic-system",
+      "description": "Advanced anaerobic digestion reactor",
+      "imageUrl": "https://picsum.photos/seed/anaerobic-1/600/600",
+      "imageHint": "anaerobic digestion"
+    }
+  ]
+}
