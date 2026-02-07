@@ -1,7 +1,8 @@
+
 import React from "react";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle2, FlaskConical, Settings, Microscope, GraduationCap, Zap, ClipboardCheck } from "lucide-react";
+import { CheckCircle2, Microscope, Zap, ClipboardCheck, Settings } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Services = () => {
@@ -59,10 +60,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           <div className="lg:w-1/3 lg:sticky lg:top-28">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Core Offerings</h2>
-            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Integrated Environmental Solutions</h3>
+            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Offerings</h2>
+            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Integrated Solutions</h3>
             <p className="text-slate-600 mb-8 leading-relaxed">
-              We specialize in integrated water and wastewater treatment, offering comprehensive end-to-end services from planning to environmental monitoring.
+              We specialize in integrated water and wastewater treatment, offering comprehensive end-to-end services from planning to monitoring.
             </p>
             <div className="relative rounded-2xl overflow-hidden aspect-video shadow-lg">
               <Image

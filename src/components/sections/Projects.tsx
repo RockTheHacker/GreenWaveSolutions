@@ -1,3 +1,4 @@
+
 import React from "react";
 import {
   Table,
@@ -15,7 +16,7 @@ const Projects = () => {
       client: "Pilkhani Distillery & Chemical Works",
       location: "Saharanpur",
       capacity: "432 M³/Day",
-      scheme: "Equalisation/Neutralisation/DAF/Anaerobic/ASP/MGF/UF/RO",
+      scheme: "Equalisation/Neutralisation/DAF/Anaerobic Digester /Activated Sludge Process/Flash Mixer/flocculation/Lamella Clarifier /MGF/UF/RO/sludge Dewatering",
       status: "Active O&M",
     },
     {
@@ -29,35 +30,35 @@ const Projects = () => {
       client: "VRS Foods Ltd",
       location: "Malanpur-Gwalior, MP",
       capacity: "850 M³/Day",
-      scheme: "Equalization/Neutralization/DAF/Anaerobic Digester (03 Nos)/ASP",
+      scheme: "Equalization/ Neutralization/DAF/ Anaerobic Digester (03 Nos)/Activated Sludge Process/sludge Dewatering",
       status: "Active O&M",
     },
     {
       client: "VRS Foods Ltd",
       location: "Gulawati (UP)",
       capacity: "450 M³/Day",
-      scheme: "Equalization/Neutralization/Anaerobic Digester/ASP",
+      scheme: "Equalization/ Neutralization /Anaerobic Digester /Activated Sludge Process.",
       status: "Active O&M",
     },
     {
       client: "Varun Beverages (PepsiCo)",
       location: "Panipat",
       capacity: "400 M³/Day",
-      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter-UF-RO",
+      scheme: "Equalization/ Neutralization /Anaerobic Digester /Activated Sludge Process /Filter- UF- RO",
       status: "O&M Service",
     },
     {
       client: "Varun Beverages (PepsiCo)",
       location: "Bhiwadi-Rajasthan",
       capacity: "600 M³/Day",
-      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter-UF-RO",
+      scheme: "Equalization/ Neutralization /Anaerobic Digester /Activated Sludge Process /Filter- UF- RO",
       status: "O&M Service",
     },
     {
       client: "Varun Beverages (PepsiCo)",
       location: "Phillaur-Ludhiana, Punjab",
       capacity: "500 M³/Day",
-      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter",
+      scheme: "Equalization/ Neutralization /Anaerobic Digester /Activated Sludge Process /Filter",
       status: "O&M Service",
     },
   ];

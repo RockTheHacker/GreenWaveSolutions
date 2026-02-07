@@ -1,7 +1,8 @@
+
 import React from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, ShieldCheck, Factory, Droplets } from "lucide-react";
+import { ArrowRight, Factory, Droplets } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Hero = () => {
@@ -25,7 +26,7 @@ const Hero = () => {
               Specialized in ETP & STP Solutions
             </p>
             <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
-              Your partner in sustainable environmental management. Providing end-to-end solutions from design and engineering to operation, maintenance, and annual service contracts.
+              Your partner in sustainable environmental management. Providing end-to-end solutions for Effluent Treatment Plants (ETP) and Sewage Treatment Plants (STP) from design and operation to maintenance and annual service contracts.
             </p>
           </div>
 
