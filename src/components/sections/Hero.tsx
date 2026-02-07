@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, ShieldCheck, Factory } from "lucide-react";
+import { ArrowRight, ShieldCheck, Factory, Droplets } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Hero = () => {
@@ -11,43 +11,48 @@ const Hero = () => {
     <section id="home" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center relative z-10">
         <div className="space-y-8 animate-in fade-in slide-in-from-left duration-1000">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-semibold">
-            <ShieldCheck className="w-4 h-4" />
-            <span>Certified Environmental Engineering Experts</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-bold">
+            <Droplets className="w-4 h-4" />
+            <span>Water & Wastewater Treatment Consultancy</span>
           </div>
           
           <h1 className="font-headline text-5xl lg:text-7xl font-bold leading-tight text-slate-900">
             Sustainable Solutions for a <span className="text-primary italic">Cleaner Environment.</span>
           </h1>
           
-          <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
-            Specialized in ETP & STP Solutions. Your partner in integrated water and wastewater management—from design and engineering to annual maintenance contracts.
-          </p>
+          <div className="space-y-4">
+            <p className="text-xl font-bold text-slate-800">
+              Specialized in ETP & STP Solutions
+            </p>
+            <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
+              Your partner in sustainable environmental management. Providing end-to-end solutions from design and engineering to operation, maintenance, and annual service contracts.
+            </p>
+          </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="h-14 px-8 text-lg font-semibold group" asChild>
+            <Button size="lg" className="h-14 px-8 text-lg font-bold group" asChild>
               <a href="#contact">
-                Get Started
+                Contact Us
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
             </Button>
-            <Button variant="outline" size="lg" className="h-14 px-8 text-lg font-semibold" asChild>
-              <a href="#services">Explore Services</a>
+            <Button variant="outline" size="lg" className="h-14 px-8 text-lg font-bold" asChild>
+              <a href="#services">Our Core Offerings</a>
             </Button>
           </div>
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-slate-200">
             <div className="space-y-1">
-              <p className="text-2xl font-bold text-primary">100+</p>
-              <p className="text-sm text-slate-500 font-medium uppercase tracking-wider">Projects</p>
+              <p className="text-2xl font-bold text-primary">Turnkey</p>
+              <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Project Execution</p>
             </div>
             <div className="space-y-1">
-              <p className="text-2xl font-bold text-primary">15+</p>
-              <p className="text-sm text-slate-500 font-medium uppercase tracking-wider">Industries</p>
+              <p className="text-2xl font-bold text-primary">NABL</p>
+              <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Accredited Lab</p>
             </div>
             <div className="space-y-1">
               <p className="text-2xl font-bold text-primary">24/7</p>
-              <p className="text-sm text-slate-500 font-medium uppercase tracking-wider">O&M Support</p>
+              <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">O&M Support</p>
             </div>
           </div>
         </div>
@@ -67,8 +72,8 @@ const Hero = () => {
               <Factory className="text-primary w-8 h-8" />
             </div>
             <div>
-              <p className="font-bold text-slate-900">Advanced ETP Systems</p>
-              <p className="text-sm text-slate-600">Zero Liquid Discharge (ZLD) Ready</p>
+              <p className="font-bold text-slate-900">Integrated Solutions</p>
+              <p className="text-sm text-slate-600">UF-RO, MEE & ZLD Systems Ready</p>
             </div>
           </div>
         </div>

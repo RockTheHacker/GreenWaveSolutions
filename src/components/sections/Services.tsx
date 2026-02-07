@@ -1,34 +1,54 @@
 import React from "react";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle2, FlaskConical, Settings, Microscope, GraduationCap } from "lucide-react";
+import { CheckCircle2, FlaskConical, Settings, Microscope, GraduationCap, Zap, ClipboardCheck } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Services = () => {
   const serviceCategories = [
     {
-      title: "Plant Solutions",
+      title: "Core Operations",
       icon: Settings,
-      description: "Design, Supply, Installation, and Commissioning of complex treatment systems.",
-      items: ["Effluent Treatment Plants (ETP)", "Sewage Treatment Plants (STP)", "Water Treatment Plants (WTP)", "UF-RO Systems & MEE-ZLD"],
+      description: "Operation, Design, Engineering, Supply, Installation & Commissioning.",
+      items: [
+        "Effluent Treatment Plants (ETP)",
+        "Sewage Treatment Plants (STP)",
+        "Water Treatment Plants (WTP)",
+        "UF-RO & MEE-ZLD Solutions"
+      ],
     },
     {
-      title: "Scientific Services",
-      icon: FlaskConical,
-      description: "Treatability studies for complex industrial effluents using advanced chemical analysis.",
-      items: ["Treatability Studies", "High-Performance Chemicals", "Process Optimization", "Sludge Management"],
-    },
-    {
-      title: "NABL Laboratory",
+      title: "Scientific & Testing",
       icon: Microscope,
-      description: "In-house testing facility for comprehensive environmental assessment.",
-      items: ["Water & Wastewater", "Air & Soil Analysis", "Sludge & Manure", "Noise & Pesticides"],
+      description: "In-house NABL-accredited Testing Laboratory for environment analysis.",
+      items: [
+        "Treatability Studies",
+        "Water & Wastewater Analysis",
+        "Air, Soil & Sludge Testing",
+        "Pesticides & Noise Monitoring"
+      ],
     },
     {
-      title: "Training & Hygiene",
-      icon: GraduationCap,
-      description: "Skill development and workplace safety assessments.",
-      items: ["Operator Training", "Chemist Certification", "Industrial Hygiene", "Safety Audits"],
+      title: "Technical O&M",
+      icon: Zap,
+      description: "Annual Operation & Maintenance (O&M) with skilled manpower.",
+      items: [
+        "Performance Enhancement",
+        "Upgradation of existing ETP/STP",
+        "High-Performance Chemicals",
+        "Plant Operator Training"
+      ],
+    },
+    {
+      title: "Regulatory & Hygiene",
+      icon: ClipboardCheck,
+      description: "Ensuring adherence to statutory and regulatory requirements.",
+      items: [
+        "Pollution Control Board (PCB)",
+        "Ground Water Authorities",
+        "Industrial Hygiene Assessment",
+        "Skill Development Programs"
+      ],
     },
   ];
 
@@ -39,10 +59,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           <div className="lg:w-1/3 lg:sticky lg:top-28">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Services</h2>
-            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Comprehensive Environmental Engineering</h3>
+            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Core Offerings</h2>
+            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Integrated Environmental Solutions</h3>
             <p className="text-slate-600 mb-8 leading-relaxed">
-              We provide end-to-end solutions for water management. From initial feasibility studies to full-scale plant commissioning and ongoing maintenance.
+              We specialize in integrated water and wastewater treatment, offering comprehensive end-to-end services from planning to environmental monitoring.
             </p>
             <div className="relative rounded-2xl overflow-hidden aspect-video shadow-lg">
               <Image

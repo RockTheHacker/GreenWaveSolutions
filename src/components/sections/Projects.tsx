@@ -1,4 +1,3 @@
-
 import React from "react";
 import {
   Table,
@@ -14,28 +13,52 @@ const Projects = () => {
   const projectsData = [
     {
       client: "Pilkhani Distillery & Chemical Works",
+      location: "Saharanpur",
       capacity: "432 M³/Day",
-      technologies: ["DAF", "Anaerobic", "RO", "UF"],
+      scheme: "Equalisation/Neutralisation/DAF/Anaerobic/ASP/MGF/UF/RO",
       status: "Active O&M",
     },
     {
-      client: "Barmalt Malting India (Rajasthan)",
+      client: "Barmalt Malting India Pvt Ltd",
+      location: "Keshwana, Rajasthan",
       capacity: "1500 M³/Day",
-      technologies: ["Anaerobic", "ASP", "ACF"],
+      scheme: "Equalization/Anaerobic Digester/ASP/PSF/ACF/Sludge Dewatering",
       status: "Active O&M",
     },
     {
-      client: "VRS Foods Ltd (Gwalior & Gulawati)",
-      capacity: "850 & 450 M³/Day",
-      technologies: ["DAF", "Anaerobic", "ASP"],
-      status: "Performance Optimized",
+      client: "VRS Foods Ltd",
+      location: "Malanpur-Gwalior, MP",
+      capacity: "850 M³/Day",
+      scheme: "Equalization/Neutralization/DAF/Anaerobic Digester (03 Nos)/ASP",
+      status: "Active O&M",
+    },
+    {
+      client: "VRS Foods Ltd",
+      location: "Gulawati (UP)",
+      capacity: "450 M³/Day",
+      scheme: "Equalization/Neutralization/Anaerobic Digester/ASP",
+      status: "Active O&M",
     },
     {
       client: "Varun Beverages (PepsiCo)",
-      capacity: "400–600 M³/Day",
-      technologies: ["Advanced Filters", "UF-RO"],
+      location: "Panipat",
+      capacity: "400 M³/Day",
+      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter-UF-RO",
       status: "O&M Service",
-      location: "Panipat, Bhiwadi, Phillaur"
+    },
+    {
+      client: "Varun Beverages (PepsiCo)",
+      location: "Bhiwadi-Rajasthan",
+      capacity: "600 M³/Day",
+      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter-UF-RO",
+      status: "O&M Service",
+    },
+    {
+      client: "Varun Beverages (PepsiCo)",
+      location: "Phillaur-Ludhiana, Punjab",
+      capacity: "500 M³/Day",
+      scheme: "Equalization/Neutralization/Anaerobic/ASP/Filter",
+      status: "O&M Service",
     },
   ];
 
@@ -45,10 +68,10 @@ const Projects = () => {
         <div className="flex flex-col lg:flex-row justify-between items-end mb-12 gap-6">
           <div className="max-w-2xl">
             <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Portfolio</h2>
-            <h3 className="font-headline text-4xl font-bold text-slate-900">Successfully Managed Projects</h3>
+            <h3 className="font-headline text-4xl font-bold text-slate-900">Projects Handled (O&M Service)</h3>
           </div>
-          <Badge variant="outline" className="px-4 py-2 text-primary border-primary/30">
-            Current O&M Services
+          <Badge variant="outline" className="px-4 py-2 text-primary border-primary/30 font-bold uppercase">
+            Active Management
           </Badge>
         </div>
 
@@ -56,10 +79,10 @@ const Projects = () => {
           <Table>
             <TableHeader className="bg-slate-50">
               <TableRow className="hover:bg-transparent border-slate-200">
-                <TableHead className="py-6 px-8 font-bold text-slate-900">Client Organization</TableHead>
-                <TableHead className="py-6 font-bold text-slate-900">Plant Capacity</TableHead>
-                <TableHead className="py-6 font-bold text-slate-900">Technologies Utilized</TableHead>
-                <TableHead className="py-6 font-bold text-slate-900">Status / Location</TableHead>
+                <TableHead className="py-6 px-8 font-bold text-slate-900">Customer Name & Location</TableHead>
+                <TableHead className="py-6 font-bold text-slate-900">Capacity (M³/Day)</TableHead>
+                <TableHead className="py-6 font-bold text-slate-900">Treatment Scheme</TableHead>
+                <TableHead className="py-6 font-bold text-slate-900">Status</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -67,22 +90,18 @@ const Projects = () => {
                 <TableRow key={idx} className="hover:bg-slate-50/50 transition-colors border-slate-100">
                   <TableCell className="py-8 px-8 align-top">
                     <p className="font-bold text-slate-900 text-lg">{project.client}</p>
-                    {project.location && <p className="text-sm text-slate-500 mt-1">{project.location}</p>}
+                    <p className="text-sm text-slate-500 font-medium mt-1">{project.location}</p>
                   </TableCell>
                   <TableCell className="py-8 align-top">
-                    <span className="font-mono text-primary font-bold">{project.capacity}</span>
+                    <span className="font-mono text-primary font-bold text-lg">{project.capacity}</span>
+                  </TableCell>
+                  <TableCell className="py-8 align-top max-w-md">
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      {project.scheme}
+                    </p>
                   </TableCell>
                   <TableCell className="py-8 align-top">
-                    <div className="flex flex-wrap gap-2">
-                      {project.technologies.map((tech) => (
-                        <Badge key={tech} variant="secondary" className="bg-emerald-50 text-emerald-800 border-emerald-100">
-                          {tech}
-                        </Badge>
-                      ))}
-                    </div>
-                  </TableCell>
-                  <TableCell className="py-8 align-top">
-                    <Badge className="bg-slate-900 text-white font-medium px-4">
+                    <Badge className="bg-slate-900 text-white font-bold px-4 py-1">
                       {project.status}
                     </Badge>
                   </TableCell>

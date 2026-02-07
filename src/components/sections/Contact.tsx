@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from "react";
@@ -37,8 +36,8 @@ const Contact = () => {
                   <UserCircle2 className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-bold text-slate-900">Dr. Bhanu Pratap Singh</p>
-                  <p className="text-sm text-slate-500">Principal Consultant</p>
+                  <p className="font-bold text-slate-900 text-lg">Dr. Bhanu Pratap Singh</p>
+                  <p className="text-sm text-slate-500 font-bold">Principal Consultant</p>
                 </div>
               </div>
 
@@ -47,8 +46,8 @@ const Contact = () => {
                   <Phone className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-bold text-slate-900">+91 9758077854</p>
-                  <p className="font-bold text-slate-900">+91 97580877854</p>
+                  <p className="font-bold text-slate-900">+91 97580 77854</p>
+                  <p className="font-bold text-slate-900">+91 97580 877854</p>
                 </div>
               </div>
 
@@ -56,7 +55,7 @@ const Contact = () => {
                 <div className="bg-primary/5 p-4 rounded-xl shrink-0">
                   <Mail className="w-6 h-6 text-primary" />
                 </div>
-                <div>
+                <div className="space-y-1">
                   <p className="font-medium text-slate-700">env.greenwave@gmail.com</p>
                   <p className="font-medium text-slate-700">bhanu.gkv1989@gmail.com</p>
                 </div>
@@ -67,8 +66,10 @@ const Contact = () => {
                   <MapPin className="w-6 h-6 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-slate-700 leading-relaxed">
-                    Singh Complex, Bhari Deendarpur, Nanauta,<br />
+                  <p className="font-bold text-slate-900">Registered Office</p>
+                  <p className="font-medium text-slate-700 leading-relaxed text-sm">
+                    Green Wave Solutions, Singh Complex,<br />
+                    Bhari Deendarpur, Nanauta,<br />
                     Saharanpur, Uttar Pradesh - 247452
                   </p>
                 </div>
@@ -94,13 +95,13 @@ const Contact = () => {
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="industry">Industry / Sector</Label>
-                    <Input id="industry" placeholder="e.g. Dairy, Distillery" className="bg-white border-slate-200" />
+                    <Input id="industry" placeholder="e.g. Dairy, Distillery, Sugar" className="bg-white border-slate-200" />
                   </div>
                   <div className="sm:col-span-2 space-y-2">
                     <Label htmlFor="message">Consultation Requirements</Label>
                     <Textarea 
                       id="message" 
-                      placeholder="Tell us about your plant requirements, treatability study needs, or compliance issues..." 
+                      placeholder="Tell us about your plant capacity (M3/Day), effluent characteristics, or compliance issues..." 
                       className="min-h-[120px] bg-white border-slate-200"
                       required
                     />
