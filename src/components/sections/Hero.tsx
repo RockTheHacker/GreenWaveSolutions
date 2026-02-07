@@ -74,7 +74,7 @@ const Hero = () => {
         </div>
       </div>
 
-      <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-1/2 -z-0" />
+      <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 transform translate-x-1/2 -z-10" />
     </section>
   );
 };

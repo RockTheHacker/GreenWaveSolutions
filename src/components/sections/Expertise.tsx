@@ -12,8 +12,8 @@ const Expertise = () => {
     <section id="expertise" className="py-24 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Technical Specialty</h2>
-          <h3 className="font-headline text-4xl font-bold text-slate-900">Advanced Biological Systems</h3>
+          <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Technical Expertise</h2>
+          <h3 className="font-headline text-4xl font-bold text-slate-900">Advanced Biological Treatment Systems</h3>
         </div>
 
         <Tabs defaultValue="aerobic" className="max-w-5xl mx-auto">

@@ -38,8 +38,8 @@ const Services = () => {
     <section id="services" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
-          <div className="lg:w-1/3 sticky top-24">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Expertise</h2>
+          <div className="lg:w-1/3 lg:sticky lg:top-28">
+            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Services</h2>
             <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Comprehensive Environmental Engineering</h3>
             <p className="text-slate-600 mb-8 leading-relaxed">
               We provide end-to-end solutions for water management. From initial feasibility studies to full-scale plant commissioning and ongoing maintenance.
@@ -48,7 +48,8 @@ const Services = () => {
               <Image
                 src={labImage?.imageUrl || "https://picsum.photos/seed/greenwave-lab/600/400"}
                 alt={labImage?.description || "Laboratory"}
-                fill
+                width={600}
+                height={400}
                 className="object-cover"
                 data-ai-hint="chemical laboratory"
               />
