@@ -7,4 +7,10 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+/**
+ * Defensive export to prevent TypeError during Server Side Rendering 
+ * or build if the JSON module is not yet resolved.
+ */
+export const PlaceHolderImages: ImagePlaceholder[] = (data && data.placeholderImages) 
+  ? (data.placeholderImages as ImagePlaceholder[]) 
+  : [];

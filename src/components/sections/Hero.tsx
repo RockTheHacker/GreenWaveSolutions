@@ -1,8 +1,7 @@
-
 import React from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Factory, Droplets } from "lucide-react";
+import { ArrowRight, Droplets, Factory } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Hero = () => {
@@ -26,7 +25,7 @@ const Hero = () => {
               Specialized in ETP & STP Solutions
             </p>
             <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
-              Your partner in sustainable environmental management. Providing end-to-end solutions from design and engineering to operation, maintenance, and annual service contracts.
+              Your Partner in Sustainable Environmental Management. Providing end-to-end solutions for Effluent Treatment Plants (ETP) and Sewage Treatment Plants (STP) from design, operation, maintenance to annual service contracts.
             </p>
           </div>
 
@@ -61,9 +60,10 @@ const Hero = () => {
         <div className="relative h-[500px] lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl animate-in fade-in zoom-in duration-1000">
           <Image
             src={heroImage?.imageUrl || "https://picsum.photos/seed/greenwave-hero/1200/800"}
-            alt={heroImage?.description || "Modern water treatment facility with advanced piping and filtration systems"}
+            alt={heroImage?.description || "Modern water treatment facility"}
             fill
             className="object-cover"
+            priority
             data-ai-hint="industrial water treatment"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
@@ -73,8 +73,8 @@ const Hero = () => {
               <Factory className="text-primary w-8 h-8" />
             </div>
             <div>
-              <p className="font-bold text-slate-900">Integrated Solutions</p>
-              <p className="text-sm text-slate-600">UF-RO, MEE & ZLD Systems Ready</p>
+              <p className="font-bold text-slate-900">Service Providers</p>
+              <p className="text-sm text-slate-600">CONSULTANCY & SERVICE PROVIDERS</p>
             </div>
           </div>
         </div>

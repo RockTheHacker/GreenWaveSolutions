@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from "react";
@@ -8,9 +7,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
 import { Phone, Mail, MapPin, Send, UserCircle2 } from "lucide-react";
-import { toast } from "@/hooks/use-toast";
+import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
+  const { toast } = useToast();
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     toast({
@@ -25,9 +26,9 @@ const Contact = () => {
         <div className="grid lg:grid-cols-3 gap-12">
           <div className="lg:col-span-1 space-y-10">
             <div>
-              <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Get In Touch</h2>
+              <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Contact Details</h2>
               <h3 className="font-headline text-4xl font-bold text-slate-900 leading-tight">
-                Request a Consultation
+                Get In Touch
               </h3>
             </div>
 
@@ -57,8 +58,8 @@ const Contact = () => {
                   <Mail className="w-6 h-6 text-primary" />
                 </div>
                 <div className="space-y-1">
-                  <p className="font-medium text-slate-700">env.greenwave@gmail.com</p>
-                  <p className="font-medium text-slate-700">bhanu.gkv1989@gmail.com</p>
+                  <p className="font-bold text-slate-700">env.greenwave@gmail.com</p>
+                  <p className="font-bold text-slate-700">bhanu.gkv1989@gmail.com</p>
                 </div>
               </div>
 
@@ -99,7 +100,7 @@ const Contact = () => {
                     <Input id="industry" placeholder="e.g. Dairy, Distillery, Sugar" className="bg-white border-slate-200" />
                   </div>
                   <div className="sm:col-span-2 space-y-2">
-                    <Label htmlFor="message">Consultation Requirements</Label>
+                    <Label htmlFor="message">Plant Capacity & Requirements</Label>
                     <Textarea 
                       id="message" 
                       placeholder="Tell us about your plant capacity (M3/Day), effluent characteristics, or compliance issues..." 

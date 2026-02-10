@@ -1,4 +1,3 @@
-
 import React from "react";
 import Link from "next/link";
 import { Droplets, Facebook, Twitter, Linkedin, Instagram, Mail, Phone } from "lucide-react";
@@ -18,7 +17,7 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed">
-              Leading the way in industrial water and wastewater management. Technical competence, professional execution, and sustainable commitment.
+              Technical Competence, Professional Execution, and Sustainable Commitment. Providing end-to-end solutions for ETP and STP.
             </p>
             <div className="flex gap-4">
               {[Facebook, Twitter, Linkedin, Instagram].map((Icon, i) => (
@@ -34,7 +33,7 @@ const Footer = () => {
             <ul className="space-y-4 text-slate-400 text-sm">
               {["Home", "About Us", "Services", "Technical Expertise", "Projects", "Compliance"].map(item => (
                 <li key={item}>
-                  <Link href={`#${item.toLowerCase().replace(/\s+/g, '')}`} className="hover:text-primary transition-colors font-medium">
+                  <Link href={`#${item.toLowerCase().replace(/\s+/g, '')}`} className="hover:text-primary transition-colors font-bold">
                     {item}
                   </Link>
                 </li>
@@ -47,11 +46,11 @@ const Footer = () => {
             <ul className="space-y-4 text-slate-400 text-sm">
               <li className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-primary shrink-0 mt-1" />
-                <span>+91 97580 77854<br/>+91 97580 877854</span>
+                <span className="font-bold">+91 97580 77854<br/>+91 97580 877854</span>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-primary shrink-0 mt-1" />
-                <span>env.greenwave@gmail.com<br/>bhanu.gkv1989@gmail.com</span>
+                <span className="font-bold">env.greenwave@gmail.com<br/>bhanu.gkv1989@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -67,12 +66,12 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="pt-10 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6 text-slate-500 text-xs font-medium">
+        <div className="pt-10 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6 text-slate-500 text-xs font-bold">
           <p>© {new Date().getFullYear()} Green Wave Solutions. All Rights Reserved.</p>
           <div className="flex gap-8">
             <Link href="#" className="hover:text-slate-300">Privacy Policy</Link>
             <Link href="#" className="hover:text-slate-300">Terms of Service</Link>
-            <Link href="#" className="hover:text-slate-300">NABL Laboratory</Link>
+            <Link href="#" className="hover:text-slate-300">NABL Lab Analysis</Link>
           </div>
         </div>
       </div>
