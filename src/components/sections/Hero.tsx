@@ -26,7 +26,7 @@ const Hero = () => {
               Specialized in ETP & STP Solutions
             </p>
             <p className="text-lg text-slate-600 max-w-xl leading-relaxed">
-              Your partner in sustainable environmental management. Providing end-to-end solutions for Effluent Treatment Plants (ETP) and Sewage Treatment Plants (STP) from design and operation to maintenance and annual service contracts.
+              Your partner in sustainable environmental management. Providing end-to-end solutions from design and engineering to operation, maintenance, and annual service contracts.
             </p>
           </div>
 
@@ -61,7 +61,7 @@ const Hero = () => {
         <div className="relative h-[500px] lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl animate-in fade-in zoom-in duration-1000">
           <Image
             src={heroImage?.imageUrl || "https://picsum.photos/seed/greenwave-hero/1200/800"}
-            alt={heroImage?.description || "Industrial Water Facility"}
+            alt={heroImage?.description || "Modern water treatment facility with advanced piping and filtration systems"}
             fill
             className="object-cover"
             data-ai-hint="industrial water treatment"

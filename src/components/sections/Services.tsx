@@ -2,7 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle2, Microscope, Zap, ClipboardCheck, Settings } from "lucide-react";
+import { CircleCheck, Microscope, Zap, ClipboardCheck, Settings } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const Services = () => {
@@ -60,15 +60,15 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
           <div className="lg:w-1/3 lg:sticky lg:top-28">
-            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Offerings</h2>
-            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Integrated Solutions</h3>
+            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Our Core Offerings</h2>
+            <h3 className="font-headline text-4xl font-bold text-slate-900 mb-6">Integrated Environmental Solutions</h3>
             <p className="text-slate-600 mb-8 leading-relaxed">
-              We specialize in integrated water and wastewater treatment, offering comprehensive end-to-end services from planning to monitoring.
+              We specialize in integrated water and wastewater treatment, offering comprehensive end-to-end services from planning to environmental monitoring.
             </p>
             <div className="relative rounded-2xl overflow-hidden aspect-video shadow-lg">
               <Image
                 src={labImage?.imageUrl || "https://picsum.photos/seed/greenwave-lab/600/400"}
-                alt={labImage?.description || "Laboratory"}
+                alt={labImage?.description || "NABL laboratory for water and environmental testing"}
                 width={600}
                 height={400}
                 className="object-cover"
@@ -92,7 +92,7 @@ const Services = () => {
                   <ul className="space-y-3">
                     {cat.items.map((item) => (
                       <li key={item} className="flex items-start gap-3 text-sm font-medium text-slate-700">
-                        <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                        <CircleCheck className="w-5 h-5 text-primary shrink-0" />
                         {item}
                       </li>
                     ))}

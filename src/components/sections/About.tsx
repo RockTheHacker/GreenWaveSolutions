@@ -36,21 +36,21 @@ const About = () => {
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
           <div>
-            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">Executive Summary</h2>
+            <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">About Green Wave Solutions</h2>
             <h3 className="font-headline text-4xl lg:text-5xl font-bold text-slate-900 mb-8 leading-tight">
               Fast-Growing Engineering Force in India
             </h3>
             <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
               <p>
-                GREEN WAVE SOLUTIONS is a fast-growing and dynamic environmental solutions company in India, committed to delivering sustainable, reliable, and cost-effective services in water and wastewater management.
+                GREEN WAVE SOLUTIONS is a dynamic environmental solutions company committed to delivering sustainable, reliable, and cost-effective services in water and wastewater management.
               </p>
               <p>
-                We specialise in integrated water and wastewater treatment solutions, offering comprehensive end-to-end services that include project planning, design, engineering, supply, installation, commissioning, operation & maintenance, and environmental monitoring.
+                Despite being one of the youngest entrants in the sector, we have rapidly established our presence through technical competence, professional execution, and a strong commitment to environmental compliance.
               </p>
               <div className="flex items-center gap-4 p-6 bg-slate-50 rounded-2xl border border-slate-100">
                 <Award className="w-12 h-12 text-primary shrink-0" />
                 <p className="text-sm font-bold text-slate-800">
-                  Driven by a team of experienced professionals and strategic partners who have successfully executed numerous turnkey projects and operational contracts.
+                  Driven by experienced professionals and strategic partners who have successfully executed numerous turnkey projects.
                 </p>
               </div>
             </div>
